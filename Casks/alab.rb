@@ -1,6 +1,6 @@
 cask "alab" do
-  version "0.213.0"
-  sha256 "ba8ec931b5142a35cd5d58b7b5589ea6693023b21f2dd58bf5b454b6e92ea441"
+  version "0.214.0"
+  sha256 "8849957641524cfe29111c76303492385e09974807030ca7e3dece3f786ca5a2"
 
   url "https://github.com/alabsystems/aterm/releases/download/v#{version}/aterm-#{version}-mac.zip"
   name "ALab"
